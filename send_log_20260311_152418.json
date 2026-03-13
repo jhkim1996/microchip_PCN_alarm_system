@@ -1,0 +1,13 @@
+{
+  "date": "2026-03-11",
+  "results": [
+    {
+      "company": "테스트 고객사",
+      "email": "jhkim@infuse.co.kr",
+      "status": "failed"
+    }
+  ],
+  "total": 1,
+  "sent": 0,
+  "failed": 1
+}

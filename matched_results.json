@@ -1,0 +1,15 @@
+[
+  {
+    "company": "테스트 고객사",
+    "email": "jhkim@infuse.co.kr",
+    "pcns": [
+      {
+        "pcn_number": "PCN-TEST-001",
+        "date": "2026-03-11",
+        "pcn_type": "Notification",
+        "part_number": "PIC16F877A",
+        "description": "테스트용 PCN 안내 메일입니다."
+      }
+    ]
+  }
+]
